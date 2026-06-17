@@ -1,0 +1,4 @@
+__pycache__/
+.env
+scores.db
+high_scores.txt
